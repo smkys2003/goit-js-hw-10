@@ -1,0 +1,41 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 400px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.form input[type='number'] {
+  padding: 10px;
+  font-size: 16px;
+}
+
+fieldset {
+  display: flex;
+  gap: 24px;
+  padding: 16px;
+}
+
+legend {
+  text-align: left;
+  padding: 0 10px;
+}
+
+.form fieldset label {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.form button {
+  padding: 12px;
+  font-size: 16px;
+}
